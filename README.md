@@ -2,6 +2,8 @@
 
 A minimal LLM-as-judge classifier in TypeScript. Built to learn the pattern Claude Code uses for its "auto mode classifier" (the thing that auto-approves safe tool calls and prompts you for risky ones).
 
+**📖 Want to re-learn the concept first? Read [LESSON.md](./LESSON.md).** That file is a standalone teaching doc — the code makes more sense after.
+
 ## The idea in one sentence
 
 Instead of a regex deciding `safe | unsafe`, an LLM reads the action + your recent message and returns one of `allow | ask | deny`. Same command can flip verdicts based on context — that's the whole point.
